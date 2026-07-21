@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Wayken — Privacy Policy</title>
+<style>
+  :root{
+    --paper:#edf0f7; --surface:#fbfcfe; --ink:#1a2133; --muted:#59627a;
+    --accent:#2c3ea0; --accent-2:#9a6a12; --line:#d6dcea; --good:#2f7d5b;
+    --chip-use:#e7ebf8; --chip-use-ink:#2c3ea0; --chip-no:#e6f1ec; --chip-no-ink:#276a4c;
+    --shadow:0 1px 2px rgba(26,33,51,.05), 0 8px 30px rgba(26,33,51,.06);
+    --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+    --sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      --paper:#0e1220; --surface:#161c2e; --ink:#e7eaf4; --muted:#98a2bc;
+      --accent:#93a4ff; --accent-2:#e0b25a; --line:#29314c; --good:#5fbe93;
+      --chip-use:#1b2340; --chip-use-ink:#a9b6ff; --chip-no:#16281f; --chip-no-ink:#7fd3ab;
+      --shadow:0 1px 2px rgba(0,0,0,.3), 0 10px 34px rgba(0,0,0,.35);
+    }
+  }
+  :root[data-theme="light"]{
+    --paper:#edf0f7; --surface:#fbfcfe; --ink:#1a2133; --muted:#59627a;
+    --accent:#2c3ea0; --accent-2:#9a6a12; --line:#d6dcea; --good:#2f7d5b;
+    --chip-use:#e7ebf8; --chip-use-ink:#2c3ea0; --chip-no:#e6f1ec; --chip-no-ink:#276a4c;
+    --shadow:0 1px 2px rgba(26,33,51,.05), 0 8px 30px rgba(26,33,51,.06);
+  }
+  :root[data-theme="dark"]{
+    --paper:#0e1220; --surface:#161c2e; --ink:#e7eaf4; --muted:#98a2bc;
+    --accent:#93a4ff; --accent-2:#e0b25a; --line:#29314c; --good:#5fbe93;
+    --chip-use:#1b2340; --chip-use-ink:#a9b6ff; --chip-no:#16281f; --chip-no-ink:#7fd3ab;
+    --shadow:0 1px 2px rgba(0,0,0,.3), 0 10px 34px rgba(0,0,0,.35);
+  }
+
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:var(--sans); font-size:1.0625rem; line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:46rem; margin:0 auto; padding:clamp(1.5rem,4vw,4rem) 1.35rem 4rem}
+  .measure{max-width:38rem}
+
+  .eyebrow{
+    font-size:.75rem; letter-spacing:.16em; text-transform:uppercase;
+    color:var(--accent); font-weight:600; margin:0 0 .9rem;
+  }
+  h1{
+    font-family:var(--serif); font-weight:600; text-wrap:balance;
+    font-size:clamp(2.1rem,6vw,3rem); line-height:1.08; letter-spacing:-.01em;
+    margin:0 0 .7rem;
+  }
+  .lede{color:var(--muted); font-size:1.075rem; margin:0 0 1.4rem; max-width:35rem}
+  .meta{
+    display:flex; flex-wrap:wrap; gap:.5rem 1.4rem; align-items:center;
+    font-size:.86rem; color:var(--muted); padding-top:1.1rem;
+    border-top:1px solid var(--line);
+  }
+  .meta b{color:var(--ink); font-weight:600}
+
+  .rule{height:2px; width:3.5rem; background:var(--accent); border:0; margin:1.9rem 0 0; border-radius:2px}
+
+  .summary{
+    margin:2.4rem 0 .5rem; background:var(--surface); border:1px solid var(--line);
+    border-radius:14px; box-shadow:var(--shadow); overflow:hidden;
+  }
+  .summary-head{
+    padding:1rem 1.3rem; border-bottom:1px solid var(--line);
+    font-family:var(--serif); font-size:1.15rem; font-weight:600;
+  }
+  .cols{display:grid; grid-template-columns:1fr 1fr; gap:0}
+  @media (max-width:33rem){ .cols{grid-template-columns:1fr} }
+  .col{padding:1.15rem 1.3rem}
+  .col + .col{border-left:1px solid var(--line)}
+  @media (max-width:33rem){ .col + .col{border-left:0; border-top:1px solid var(--line)} }
+  .col h3{
+    margin:0 0 .8rem; font-size:.74rem; letter-spacing:.12em; text-transform:uppercase;
+    font-weight:700; color:var(--muted);
+  }
+  .col ul{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:.6rem}
+  .col li{display:flex; gap:.6rem; font-size:.95rem; line-height:1.45; align-items:flex-start}
+  .mark{flex:none; width:1.15rem; height:1.15rem; margin-top:.15rem; border-radius:50%;
+    display:grid; place-items:center; font-size:.72rem; font-weight:700}
+  .mark.use{background:var(--chip-use); color:var(--chip-use-ink)}
+  .mark.no{background:var(--chip-no); color:var(--chip-no-ink)}
+
+  section{margin-top:2.6rem}
+  section > h2{
+    font-family:var(--serif); font-weight:600; font-size:1.32rem; line-height:1.25;
+    margin:0 0 .7rem; display:flex; gap:.7rem; align-items:baseline; text-wrap:balance;
+  }
+  section > h2 .num{
+    font-family:var(--sans); font-size:.8rem; font-weight:700; color:var(--accent);
+    font-variant-numeric:tabular-nums; letter-spacing:.02em; flex:none;
+    padding-top:.15rem;
+  }
+  h4{font-size:1rem; font-weight:700; margin:1.3rem 0 .35rem; color:var(--ink)}
+  p{margin:.6rem 0}
+  a{color:var(--accent); text-decoration:underline; text-underline-offset:2px; text-decoration-thickness:1px}
+  a:hover{text-decoration-thickness:2px}
+  ul.body{margin:.5rem 0; padding-left:1.15rem}
+  ul.body li{margin:.35rem 0}
+  strong{font-weight:650}
+
+  .contact{
+    margin-top:2.6rem; background:var(--surface); border:1px solid var(--line);
+    border-radius:14px; padding:1.3rem 1.4rem; box-shadow:var(--shadow);
+  }
+  .contact h2{margin-top:0}
+  .contact a{font-weight:600}
+
+  footer{
+    margin-top:2.6rem; padding-top:1.2rem; border-top:1px solid var(--line);
+    font-size:.82rem; color:var(--muted); display:flex; flex-wrap:wrap; gap:.4rem 1rem;
+    justify-content:space-between;
+  }
+
+  :focus-visible{outline:2px solid var(--accent); outline-offset:2px; border-radius:3px}
+
+  .reveal{opacity:0; transform:translateY(10px); animation:rise .7s cubic-bezier(.2,.7,.2,1) forwards}
+  .reveal:nth-child(2){animation-delay:.06s}
+  @keyframes rise{to{opacity:1; transform:none}}
+  @media (prefers-reduced-motion:reduce){ .reveal{animation:none; opacity:1; transform:none} }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <p class="eyebrow reveal">A Wayken · Wayken Games</p>
+    <h1 class="reveal">Privacy Policy</h1>
+    <p class="lede">A Wayken (“The Path Beyond One’s Ken”) is a fantasy runner. It saves your progress on your device, offers optional leaderboards through Google Play Games, and shows optional rewarded ads through Google AdMob. This policy explains exactly what that involves.</p>
+    <div class="meta">
+      <span><b>Effective</b> 22 July 2026</span>
+      <span><b>Published by</b> Fadi Haddad</span>
+      <span><b>Studio</b> Wayken Games</span>
+    </div>
+    <hr class="rule">
+  </header>
+
+  <div class="summary" aria-label="Data at a glance">
+    <div class="summary-head">At a glance</div>
+    <div class="cols">
+      <div class="col">
+        <h3>What the game uses</h3>
+        <ul>
+          <li><span class="mark use" aria-hidden="true">•</span><span><strong>Your game progress</strong> — levels, coins, upgrades and settings, saved on your device.</span></li>
+          <li><span class="mark use" aria-hidden="true">•</span><span><strong>Google Play Games</strong> — only if you sign in: your Play Games name and best level, to show leaderboards.</span></li>
+          <li><span class="mark use" aria-hidden="true">•</span><span><strong>Rewarded ads (Google AdMob)</strong> — optional ads you can watch for in-game rewards; AdMob uses your device’s advertising ID.</span></li>
+        </ul>
+      </div>
+      <div class="col">
+        <h3>What it never touches</h3>
+        <ul>
+          <li><span class="mark no" aria-hidden="true">✓</span><span>No name, email or phone number</span></li>
+          <li><span class="mark no" aria-hidden="true">✓</span><span>No contacts, photos or files</span></li>
+          <li><span class="mark no" aria-hidden="true">✓</span><span>No payment information</span></li>
+          <li><span class="mark no" aria-hidden="true">✓</span><span>No analytics or trackers of our own</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="measure">
+    <section>
+      <h2><span class="num">01</span> Who we are</h2>
+      <p>A Wayken (“the game”, “we”, “us”) is developed and published by <strong>Fadi Haddad</strong>, an independent game developer working under the studio name <strong>Wayken Games</strong>. This policy explains what information the game handles when you play, and the choices you have. It covers the A Wayken mobile application only.</p>
+    </section>
+
+    <section>
+      <h2><span class="num">02</span> Information the game handles</h2>
+
+      <h4>Saved on your device</h4>
+      <p>As you play, the game stores your progress locally in the app’s save file on your device. This includes your current level, coins and other in-game currency, purchased upgrades, selected character, tutorial progress, your endless-mode best, and your settings (such as graphics quality and music on/off). This save stays on your device — it is not sent to us, and we do not have a server that receives it.</p>
+
+      <h4>Google Play Games Services (optional)</h4>
+      <p>The game offers online leaderboards through <strong>Google Play Games Services</strong>. If you sign in with Google Play Games, then:</p>
+      <ul class="body">
+        <li>Google shares your <strong>Play Games display name and player ID</strong> with the game so your name can appear on the leaderboard.</li>
+        <li>Your <strong>highest level reached</strong> is submitted to Google’s leaderboard for that game.</li>
+        <li>The game reads the public (Global) and friends (Social) leaderboard entries — other players’ Play Games names and scores — to display the rankings.</li>
+      </ul>
+      <p>This information is handled by <strong>Google</strong> under Google’s own privacy policy. We do not run our own servers or accounts, and we do not store this data ourselves. If you never sign in, no leaderboard data is sent or received, and you can still play the whole game offline.</p>
+
+      <h4>Advertising (Google AdMob)</h4>
+      <p>The game shows <strong>optional rewarded advertisements</strong> through <strong>Google AdMob</strong> (a Google service) — for example, an ad you can choose to watch to revive a run or earn bonus coins. Ads are not forced on you; you choose when to watch one. To select and measure ads, Google AdMob and its ad partners may collect and process:</p>
+      <ul class="body">
+        <li>your device’s <strong>advertising ID</strong> and general device information (such as device model, operating-system version, and language);</li>
+        <li>your <strong>IP address</strong>, which gives an approximate (coarse) location such as country or region;</li>
+        <li>ad-interaction data, such as which ads were shown, viewed, or clicked.</li>
+      </ul>
+      <p>This data is used to serve and measure ads, which may be personalized or non-personalized depending on your settings and consent. It is collected and controlled by <strong>Google</strong> and its ad partners under their own policies — see <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">how Google uses data from AdMob</a> and the <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google partner policy</a>. You can reset your advertising ID or opt out of ad personalization at any time in your device settings (Android: <em>Settings → Google → Ads</em>). Where required by law, the game will ask for your consent before showing personalized ads.</p>
+
+      <h4>What we never collect</h4>
+      <p>We do not collect your name, email address, phone number, precise location, contacts, photos, or files, and the game does not collect payment information (it currently has no in-app purchases). Apart from the leaderboard and advertising services described above, the game runs <strong>no analytics or crash-reporting SDKs of our own</strong> and no other third-party trackers.</p>
+    </section>
+
+    <section>
+      <h2><span class="num">03</span> How this information is used</h2>
+      <ul class="body">
+        <li><strong>Your saved progress</strong> is used only to let you continue where you left off and keep your settings between sessions.</li>
+        <li><strong>Google Play Games data</strong> is used only to show leaderboards and your ranking, and only when you have chosen to sign in.</li>
+        <li><strong>Advertising data</strong> is used by Google AdMob to select, deliver, and measure the rewarded ads you choose to watch.</li>
+      </ul>
+      <p>We do not sell your information, and we do not build our own advertising or marketing profiles about you.</p>
+    </section>
+
+    <section>
+      <h2><span class="num">04</span> Sharing and third parties</h2>
+      <p>The only third party involved is <strong>Google</strong>, through two of its services:</p>
+      <ul class="body">
+        <li><strong>Google Play Games Services</strong> — for optional sign-in and leaderboards.</li>
+        <li><strong>Google AdMob</strong> — for the optional rewarded ads, including AdMob’s ad partners who help serve those ads.</li>
+      </ul>
+      <p>Both are governed by the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>. We do not share, rent, or sell your information to anyone else.</p>
+    </section>
+
+    <section>
+      <h2><span class="num">05</span> Keeping and deleting your data</h2>
+      <ul class="body">
+        <li><strong>On-device save:</strong> your progress remains on your device until you delete it. Uninstalling the game removes the local save.</li>
+        <li><strong>Leaderboard &amp; Play Games data:</strong> managed by Google. You can review or delete your Google Play Games data from your Google account — see <a href="https://support.google.com/googleplay/answer/6236481" target="_blank" rel="noopener">Manage your Play Games data</a>. To request removal of your entry from A Wayken’s leaderboard, contact us below.</li>
+        <li><strong>Advertising data:</strong> you can reset or delete your advertising ID in your device settings, which limits how ads are tailored to you. Ad data held by Google is managed under Google’s own controls.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="num">06</span> Children’s privacy</h2>
+      <p>A Wayken is not directed at children under 13 (or the minimum age required in your country). We do not knowingly collect personal information from children. Because the game shows ads and can connect to Google Play Games, it is intended for a general audience rather than children. If you believe a child has provided information through the game, please contact us and we will help address it.</p>
+    </section>
+
+    <section>
+      <h2><span class="num">07</span> Security</h2>
+      <p>Your saved progress is held on your own device. Any information exchanged with Google Play Games or Google AdMob is transmitted and stored by Google using its own security measures. No method of storage or transmission is ever completely secure, but the game is designed to handle as little information as possible.</p>
+    </section>
+
+    <section>
+      <h2><span class="num">08</span> Changes to this policy</h2>
+      <p>We may update this policy as the game evolves — for example, if we add in-app purchases, cloud saves, or change how ads work. When we do, we will revise the “Effective” date at the top and, for significant changes, note them within the game or its store listing. Continued use of the game after an update means you accept the revised policy.</p>
+    </section>
+
+    <div class="contact">
+      <h2><span class="num" style="visibility:hidden">09</span> Contact us</h2>
+      <p>Questions about this policy or your data? Reach us at:</p>
+      <p><strong>Wayken Games</strong> — A Wayken<br>
+      <a href="mailto:waykengames@outlook.com">waykengames@outlook.com</a></p>
+    </div>
+  </div>
+
+  <footer>
+    <span>A Wayken — by Fadi Haddad · Wayken Games</span>
+    <span>Last updated 22 July 2026</span>
+  </footer>
+</main>
+</body>
+</html>
